@@ -115,6 +115,14 @@ enum QAData {
                 "What is well documented is that scientists in Muslim societies made major discoveries centuries before Europe — in algebra, optics, medicine and astronomy. The Ismaili tradition sees faith and science as complementary, and reads scripture for its inner meaning rather than as a science textbook.",
                 "See 'Faith & Science' on the Learn tab."
                ]),
+        QAItem(question: "What do Ismailis believe about Neanderthals and other human species?",
+               category: "Faith & Science",
+               tags: ["neanderthal", "neanderthals", "denisovan", "human species", "hominin", "homo erectus", "adam", "first human", "evolution", "ancestors"],
+               answer: [
+                "There is no official Ismaili teaching on specific human species, but Ismaili thought fits the science well. Aga Khan III accepted evolution and described creation as a continuous process rather than a single act in time.",
+                "Classical Ismaili thinkers read the story of Adam symbolically: Adam was a naturally born human, the first to receive divine guidance, not the first biological human. An old tradition attributes to Hazrat Ali the saying that there were many people before Adam.",
+                "Whether other human species had a rational soul is an open question the tradition never addressed. These are scholars' interpretations — see Learn → Faith & Science → Fits, and ask ITREB for the community's position."
+               ]),
         QAItem(question: "What did Muslim scientists discover?",
                category: "Faith & Science",
                tags: ["inventions", "discoveries", "algebra", "optics", "medicine", "golden age", "muslim scientists"],

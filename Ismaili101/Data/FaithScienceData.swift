@@ -126,6 +126,12 @@ enum FaithScienceData {
             "Because Ismaili thought reads creation stories for their meaning, it does not need the universe to be young or species to be fixed. Creation as 'origination' (ibda') is timeless; science describes how the physical world has unfolded in time.",
             "Classical Ismaili cosmology even pictured creation rising in stages — minerals, plants, animals, humans — long before modern biology."
         ]),
+        Lesson(heading: "Neanderthals and other human species", symbol: "person.3.sequence.fill", body: [
+            "Science has found that our species, Homo sapiens, was not the only kind of human. Neanderthals, Denisovans, Homo erectus and others lived across Africa, Europe and Asia — and some lived alongside early modern humans. Most people outside Africa today even carry a small share of Neanderthal DNA.",
+            "There is no official Ismaili teaching about specific human species. But Ismaili thought fits this science well. Aga Khan III accepted evolution and described creation as 'a perpetual and constant event', not a single act in time.",
+            "Classical Ismaili thinkers also read the story of Adam symbolically (ta'wil). In their reading, Adam was a naturally born human, and his 'creation' in the Qur'an refers to his spiritual upbringing — the first human to receive divine guidance, not the first biological human. An old tradition among Ismailis even attributes to Hazrat Ali the saying that there were many people before Adam, and Ismaili sources speak of humanity passing through many cycles.",
+            "One question stays open. In Ismaili philosophy, what makes us human in the deepest sense is the rational soul — the capacity to reason and to know God. Did other human species share it? The tradition never addressed this, because no one knew they existed. These are scholars' interpretations; for the community's position, ask your local ITREB."
+        ], reflection: "Does knowing we had human 'cousins' change how I think about what makes a human being?"),
         Lesson(heading: "Faith and science answer different questions", symbol: "arrow.left.arrow.right", body: [
             "Science asks how: how stars form, how life evolves, how the brain works. It does this brilliantly.",
             "Some questions lie outside what experiments can settle: Why is there something rather than nothing? What makes a life meaningful? Why should we be good? Religion and philosophy are attempts to answer these."

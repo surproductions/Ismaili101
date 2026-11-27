@@ -57,6 +57,8 @@ enum TrueFalseData {
         TF("The Tusi couple appears in Copernicus's 1543 book.", true, "Al-Tusi's device reappears in Copernicus's work."),
         TF("A crater on the Moon is named after the Fatimid astronomer Ibn Yunus.", true, "His eclipse records were used centuries later."),
         TF("The Qarawiyyin in Fez was founded by a woman, Fatima al-Fihri.", true, "In 859."),
-        TF("Georges Lemaître, who first proposed the Big Bang theory, was an atheist.", false, "He was a Catholic priest.")
+        TF("Georges Lemaître, who first proposed the Big Bang theory, was an atheist.", false, "He was a Catholic priest."),
+        TF("Classical Ismaili thinkers read the story of Adam symbolically.", true, "Through ta'wil, Adam's 'creation' was read as his spiritual upbringing."),
+        TF("Aga Khan III rejected the theory of evolution.", false, "He accepted evolution and reconciled it with his faith in God as Creator.")
     ]
 }

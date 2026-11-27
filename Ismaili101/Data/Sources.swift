@@ -59,6 +59,10 @@ enum Src {
     static let biruni = SourceLink(title: "Al-Biruni and the size of the Earth — ThatsMaths", url: "https://thatsmaths.com/2021/06/10/al-biruni-and-the-size-of-the-earth/")
     static let mactutorBiruni = SourceLink(title: "Al-Biruni — MacTutor History of Mathematics", url: "https://mathshistory.st-andrews.ac.uk/SH/al_biruni_sh.pdf")
     static let eclipses = SourceLink(title: "Observations of eclipses by medieval Arab astronomers — Cambridge University Press", url: "https://www.cambridge.org/core/books/historical-eclipses-and-earths-rotation/observations-of-eclipses-by-medieval-arab-astronomers/A4206E9AED9228A4D9548522A898DEEA")
+    static let andaniEvolution = SourceLink(title: "Evolving Creation: An Ismaili Muslim Interpretation of Evolution — Khalil Andani, Zygon (2022)", url: "https://zygonjournal.org/article/id/14825")
+    static let gnosisEvolution = SourceLink(title: "An Ismaili Muslim Reconciliation of Creation and Evolution — Ismaili Gnosis (independent)", url: "https://www.ismailignosis.com/p/an-ismaili-muslim-reconciliation-of-creation-and-evolution")
+    static let lewisAdam = SourceLink(title: "An Ismaili Interpretation of the Fall of Adam — Bernard Lewis, Bulletin of SOAS", url: "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/an-ismaili-interpretation-of-the-fall-of-adam/47B3D545C6445F2CE1649E31B826D3A7")
+    static let akIIIMemoirs = SourceLink(title: "The Memoirs of Aga Khan: World Enough and Time (1954) — Internet Archive", url: "https://archive.org/stream/TheMemoirsOfAGAKHAN1/The+Memoirs+of+AGA+KHAN-1_djvu.txt")
     static let pew = SourceLink(title: "How the global religious landscape changed from 2010 to 2020 — Pew Research Center", url: "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/")
     static let fatraStudy = SourceLink(title: "Studying narrations accusing the Prophet of contemplating suicide — Salam University", url: "https://journal.salam.edu.af/index.php/online/article/view/123")
     static let seerahFatra = SourceLink(title: "Interruption of revelation — Seerah", url: "https://seerah.gtaf.org/books/1/chapters/7/interruption-of-revelation")
@@ -76,7 +80,7 @@ enum Sources {
         4: [Src.iisKhusraw, Src.andaniExegesis, Src.quran("24:35", "24/35")],
         5: [Src.iisNizari, Src.iisAccession, Src.amaanaHistory],
         6: [Src.wikiGinans, Src.iisNizari],
-        7: [Src.wikiIbnYunus, Src.walkerCreation, Src.iisNizari],
+        7: [Src.wikiIbnYunus, Src.walkerCreation, Src.iisNizari, Src.andaniEvolution, Src.akIIIMemoirs],
         8: [Src.quran("2:286", "2/286"), Src.khusrawEthics],
         9: [Src.wikiAgaKhanV, Src.iisAgaKhanV, Src.wikiConstitution, Src.canadaHistory],
         10: [Src.akdnWho, Src.canadaHistory],
@@ -93,7 +97,8 @@ enum Sources {
     static let people = [Src.wikiGinans, Src.wikiSadardin, Src.viraniSadrDin, Src.wikiWomen, Src.harvardAKIII, Src.iepKhusraw]
     static let impact = [Src.akdnWho, Src.akhs, Src.akah, Src.akes, Src.akuBrochure, Src.akfUSA, Src.wikiUCA, Src.wikiHistoricCities, Src.wikiAKFED, Src.nationMedia]
     static let contributions = [Src.akdnWho, Src.wikiHistoricCities, Src.canadaHistory, Src.wikiIbnYunus]
-    static let faithScience = [Src.wikiIbnYunus, Src.wikiIjliya, Src.biruni, Src.mactutorBiruni, Src.eclipses]
+    static let faithScience = [Src.wikiIbnYunus, Src.wikiIjliya, Src.biruni, Src.mactutorBiruni, Src.eclipses,
+                               Src.andaniEvolution, Src.gnosisEvolution, Src.lewisAdam, Src.akIIIMemoirs]
     static let compare = [Src.pew, Src.iisNizari]
 
     static let byAgency: [String: [SourceLink]] = [
