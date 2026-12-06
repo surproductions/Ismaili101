@@ -86,6 +86,14 @@ enum QAData {
                 "The Qur'an says God created humankind to worship Him (51:56), and many commentators understood this to include knowing God. Ismaili thinkers placed knowledge at the heart of the soul's purpose.",
                 "In this view, our souls come from a perfect source and are here to grow — through knowledge, goodness, remembrance and the Imam's guidance — and to return. Human life is where the purpose of creation comes together."
                ]),
+        QAItem(question: "Why would an all-powerful God want to be praised?",
+               category: "Big Questions",
+               tags: ["praise", "worship", "why worship", "ego", "need", "gratitude", "fun", "purpose", "prayer"],
+               answer: [
+                "Islam agrees that God needs nothing: the Qur'an calls God 'the Free of all need, the Praiseworthy' (35:15). Worship adds nothing to God, and in Ismaili thought God is beyond every human quality, including ego.",
+                "Worship is for us. Like saying 'wow' at a sunset, praise completes our own delight, and gratitude changes the one who feels it. Ismaili thinkers saw worship as the soul turning toward its source to grow and to know God (ma'rifa).",
+                "Islam doesn't oppose joy — the tradition teaches that the deepest joy is knowing God. See Chapter 15, 'The Big Questions'."
+               ]),
         QAItem(question: "What happens when we die?",
                category: "Big Questions",
                tags: ["death", "die", "pass away", "afterlife", "soul", "hereafter"],

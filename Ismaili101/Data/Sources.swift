@@ -88,7 +88,8 @@ enum Sources {
         12: [Src.iepKhusraw, Src.walkerCreation],
         13: [Src.hunsberger, Src.iepKhusraw, Src.pilgrimsProvision],
         14: [Src.iepKhusraw, Src.purposeCreation, Src.iisNizari],
-        15: [Src.walkerCreation, Src.purposeCreation, Src.pilgrimsProvision, Src.quran("51:56", "51/56")],
+        15: [Src.walkerCreation, Src.purposeCreation, Src.pilgrimsProvision, Src.quran("51:56", "51/56"),
+             Src.quran("35:15", "35/15"), Src.akIIIMemoirs],
         16: [Src.seerahFatra, Src.fatraStudy, Src.quran("96:1–5", "96/1-5"), Src.quran("93:3", "93/3")]
     ]
 

@@ -59,6 +59,7 @@ enum TrueFalseData {
         TF("The Qarawiyyin in Fez was founded by a woman, Fatima al-Fihri.", true, "In 859."),
         TF("Georges Lemaître, who first proposed the Big Bang theory, was an atheist.", false, "He was a Catholic priest."),
         TF("Classical Ismaili thinkers read the story of Adam symbolically.", true, "Through ta'wil, Adam's 'creation' was read as his spiritual upbringing."),
-        TF("Aga Khan III rejected the theory of evolution.", false, "He accepted evolution and reconciled it with his faith in God as Creator.")
+        TF("Aga Khan III rejected the theory of evolution.", false, "He accepted evolution and reconciled it with his faith in God as Creator."),
+        TF("The Qur'an teaches that God needs human worship.", false, "It calls God 'the Free of all need' (35:15); worship benefits the worshipper.")
     ]
 }
